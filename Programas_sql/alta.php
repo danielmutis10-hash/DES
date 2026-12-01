@@ -1,0 +1,8 @@
+<?php
+
+include "funciones.php";
+
+
+
+
+?>
