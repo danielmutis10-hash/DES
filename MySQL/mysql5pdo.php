@@ -52,8 +52,8 @@ try {
     echo "Código de error: " . $e->getCode() . "<br>";
 
     
-    }
 }
+
 
 $conn = null;
 ?>
