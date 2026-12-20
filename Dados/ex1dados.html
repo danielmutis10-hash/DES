@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego de Dados</title>
+</head>
+<body>
+    <h1>Juego de Dados</h1>
+    <p>Introduce los 4 jugadores y el número de dados (entre 1 y 10).</p>
+
+    <form action="ex1dados.php" method="post">
+        <p>
+            <label for="j1">Jugador 1:</label>
+            <input type="text" id="j1" name="jug1" required>
+        </p>
+        <p>
+            <label for="j2">Jugador 2:</label>
+            <input type="text" id="j2" name="jug2" required>
+        </p>
+        <p>
+            <label for="j3">Jugador 3:</label>
+            <input type="text" id="j3" name="jug3" required>
+        </p>
+        <p>
+            <label for="j4">Jugador 4:</label>
+            <input type="text" id="j4" name="jug4" required>
+        </p>
+        <p>
+            <label for="numdados">Número de dados (1-10):</label>
+            <input type="number" id="numdados" name="numdados" value="2">
+        </p>
+        <p>
+            <button type="submit">Tirar Dados</button>
+            <button type="reset">Limpiar</button>
+        </p>
+    </form>
+</body>
+</html>
