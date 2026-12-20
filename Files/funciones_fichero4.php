@@ -30,14 +30,14 @@
                 continue;
             }
 
-            $campos = explode("##", $linea);
+            $cachos = explode("##", $linea);
 
             $alumnos[] = [
-                "nombre"    => trim($campos[0] ?? ""),
-                "apellido1" => trim($campos[1] ?? ""),
-                "apellido2" => trim($campos[2] ?? ""),
-                "fecna"     => trim($campos[3] ?? ""),
-                "localidad" => trim($campos[4] ?? ""),
+                "nombre"    => trim($cachos[0] ?? ""),
+                "apellido1" => trim($cachos[1] ?? ""),
+                "apellido2" => trim($cachos[2] ?? ""),
+                "fecna"     => trim($cachos[3] ?? ""),
+                "localidad" => trim($cachos[4] ?? ""),
             ];
         }
 
