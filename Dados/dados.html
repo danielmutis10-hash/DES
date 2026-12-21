@@ -1,0 +1,54 @@
+<HTML>
+
+<HEAD> 
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+     <title>JUEGO DADOS - LDV</title>
+    <link rel="stylesheet" href="./bootstrap.min.css">
+  </head>
+
+</HEAD>
+
+<BODY>
+
+<form name='juegodados' action='dados.php' method='post'>
+
+  <div class="container ">
+    <!--Aplicacion-->
+		<div class="card border-success mb-3" style="max-width: 30rem; margin-top: 60px;">
+		  <div class="card-header"><B>JUEGO DADOS</B> </div>
+		    <div class="card-body">
+
+
+
+          <!--Modificación en la agregación de ids y un place holder como referencia-->
+          <B>Jugador 1: </B><input type='text' name='jug1' id='j1' value='' placeholder=" Leonardo Da Vinci" size=25><br><br> 
+          <B>Jugador 2: </B><input type='text' name='jug2' id='j2' value='' placeholder=" Isaac Newton" size=25><br><br> 
+          <B>Jugador 3: </B><input type='text' name='jug3' id='j3' value='' placeholder=" Miguel Angel" size=25><br><br> 
+          <B>Jugador 4: </B><input type='text' name='jug4' id='j4' value='' placeholder=" Copernico" size=25><br><br><br> 
+          
+          <B>Numero Dados: <input type='text' name='numdados' id='numdados' value='' placeholder="7" size=5><br><br>
+
+
+          <B>Pulsa para Tirar Dados: 
+          <div>
+
+            <input type="submit" value="Tirar Dados" name="tirar" class="btn btn-warning disabled">
+            
+          </div>
+        </div>
+      </div>  
+    </div>
+  </div>	
+
+
+
+
+
+
+</FORM>
+
+</BODY>
+
+</HTML>
